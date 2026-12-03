@@ -1,7 +1,17 @@
 {
   "_nota": "Fonte di verità dei post LinkedIn sul sito. Ogni giovedì il passo 'aggiorna-sito-linkedin' della pubblicazione personale aggiunge il post (url = rilancio personale) e aggiorna reazioni/impression. url_3i = post del martedì su 3i group. Se url è null il sito linka url_3i.",
-  "aggiornato": "2026-11-26T09:40:06+00:00",
+  "aggiornato": "2026-12-03T09:39:29+00:00",
   "post": [
+    {
+      "id": "W49-2026",
+      "titolo": "Ciclo 2027 della diagnosi energetica: si comincia dai contatori",
+      "estratto": "Una diagnosi fatta di corsa si paga due volte. A chi rientra nel ciclo 2027 conviene partire dalle misure: dodici mesi di dati mancanti non si recuperano.",
+      "data": "2026-12-03",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534165712462868480/",
+      "url_3i": "https://www.linkedin.com/feed/update/urn:li:activity:7533492620212506625/",
+      "reazioni": 0,
+      "impression": 6
+    },
     {
       "id": "W48-2026",
       "titolo": "SIMEST e diagnosi energetica: prima si guarda il de minimis che resta",
@@ -9,8 +19,8 @@
       "data": "2026-11-26",
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531628759448199168/",
       "url_3i": "https://www.linkedin.com/feed/update/urn:li:activity:7530955948597714944/",
-      "reazioni": 0,
-      "impression": 15
+      "reazioni": 5,
+      "impression": 86
     },
     {
       "id": "W47-2026",
@@ -19,8 +29,8 @@
       "data": "2026-11-20",
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7529454898250305537/",
       "url_3i": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528399231909548034/",
-      "reazioni": 5,
-      "impression": 102
+      "reazioni": 6,
+      "impression": 122
     },
     {
       "id": "W43-2026",
