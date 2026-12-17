@@ -1,6 +1,6 @@
 {
   "_nota": "Fonte di verità dei post LinkedIn sul sito. Ogni giovedì il passo 'aggiorna-sito-linkedin' della pubblicazione personale aggiunge il post (url = rilancio personale) e aggiorna reazioni/impression. url_3i = post del martedì su 3i group. Se url è null il sito linka url_3i.",
-  "aggiornato": "2026-12-11T13:40:54+00:00",
+  "aggiornato": "2026-12-17T14:13:42+00:00",
   "post": [
     {
       "id": "W49-2026",
@@ -10,7 +10,7 @@
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534165712462868480/",
       "url_3i": "https://www.linkedin.com/feed/update/urn:li:activity:7533492620212506625/",
       "reazioni": 6,
-      "impression": 173
+      "impression": 185
     },
     {
       "id": "W48-2026",
@@ -20,7 +20,7 @@
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531628759448199168/",
       "url_3i": "https://www.linkedin.com/feed/update/urn:li:activity:7530955948597714944/",
       "reazioni": 6,
-      "impression": 97
+      "impression": 103
     },
     {
       "id": "W47-2026",
@@ -30,7 +30,7 @@
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7529454898250305537/",
       "url_3i": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528399231909548034/",
       "reazioni": 6,
-      "impression": 131
+      "impression": 138
     },
     {
       "id": "W43-2026",
@@ -40,7 +40,7 @@
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7518930685835829249/",
       "url_3i": "https://www.linkedin.com/feed/update/urn:li:activity:7518257750355714048/",
       "reazioni": 7,
-      "impression": 222
+      "impression": 224
     },
     {
       "id": "W42-2026",
@@ -50,7 +50,7 @@
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7516394846383759360/",
       "url_3i": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7515460823998197760/",
       "reazioni": 4,
-      "impression": 273
+      "impression": 275
     },
     {
       "id": "W41-2026",
