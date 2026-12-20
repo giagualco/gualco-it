@@ -6,7 +6,8 @@
     "url": "https://giagualco.github.io/quanto-fotovoltaico-mi-serve/",
     "temi": [
       "casa"
-    ]
+    ],
+    "per": "casa"
   },
   {
     "id": "auto",
@@ -15,7 +16,8 @@
     "url": "https://giagualco.github.io/elettrica-o-termica/",
     "temi": [
       "mobilita"
-    ]
+    ],
+    "per": "casa"
   },
   {
     "id": "colonnine",
@@ -25,7 +27,8 @@
     "temi": [
       "mobilita",
       "casa"
-    ]
+    ],
+    "per": "casa"
   },
   {
     "id": "enea",
@@ -34,7 +37,8 @@
     "url": "https://nuovi-limiti-enea.netlify.app",
     "temi": [
       "abc"
-    ]
+    ],
+    "per": "azienda"
   },
   {
     "id": "assessment",
@@ -43,6 +47,7 @@
     "url": "https://assessment.energetico.workers.dev",
     "temi": [
       "abc"
-    ]
+    ],
+    "per": "azienda"
   }
 ]

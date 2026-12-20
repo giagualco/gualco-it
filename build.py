@@ -151,7 +151,7 @@ def post_li():
 
 def strumenti():
     return [{"fonte": "tool", "id": t["id"], "titolo": t["nome"], "desc": t["desc"], "url": t["url"],
-             "data": None, "temi": t.get("temi", []), "rubrica": None} for t in TOOLS]
+             "data": None, "temi": t.get("temi", []), "rubrica": None, "per": t.get("per", "casa")} for t in TOOLS]
 
 
 per_data = lambda x: x.get("data") or ""  # noqa: E731
@@ -335,13 +335,27 @@ def sez_linkedin():
 </div></section>'''
 
 
+GRUPPI_TOOL = [("casa", "Per la casa", "Fotovoltaico, auto, colonnina: i conti di chi decide per la propria famiglia."),
+               ("azienda", "Per l'azienda", "Obblighi, consumi e investimenti di chi gestisce un sito produttivo.")]
+
+
+def gruppi_tool():
+    out = []
+    for chiave, titolo, sotto in GRUPPI_TOOL:
+        tt = [t for t in TOOL if t.get("per", "casa") == chiave]
+        if tt:
+            out.append(f'<div class="gruppo-tool" id="tool-{chiave}"><h3 class="gruppo-tit">{e(titolo)}</h3>'
+                       f'<p class="gruppo-sotto">{e(sotto)}</p><div class="griglia">{"".join(card_tool(t) for t in tt)}</div></div>')
+    return "".join(out)
+
+
 def sez_tool():
     if not TOOL:
         return ""
     return f'''<section class="sez" id="tool"><div class="wrap">
 <div class="testa"><div><p class="kick">Gratis, senza registrazione</p><h2>I tool per fare i conti</h2>
 <p class="lead">Prima di firmare un preventivo o chiedere un incentivo, fai il conto da solo.</p></div></div>
-<div class="griglia">{"".join(card_tool(t) for t in TOOL)}</div>
+{gruppi_tool()}
 </div></section>'''
 
 
