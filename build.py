@@ -255,7 +255,7 @@ def sez_hero():
     return f'''<header class="hero" id="top"><div class="wrap">
 <div class="hero-top">
   <div class="hero-txt">
-    <p class="kick">Energy manager · Divulgazione</p>
+    <p class="kick">I conti veri dell'energia</p>
     <h1>Gianluca Gualco</h1>
     <p class="intro">Spiego l'energia in quattro posti diversi: i post su LinkedIn, i video su YouTube, gli articoli su Substack e i calcolatori gratuiti. Qui li trovi tutti insieme, aggiornati ogni giorno.</p>
     <p class="riga">Scegli da dove partire</p>

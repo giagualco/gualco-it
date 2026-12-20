@@ -9,7 +9,7 @@
   --gufo-fill:#7C5CFF;--gufo-ink:#B39DFF;
   --cc-fill:#FF4D2E;--cc-ink:#FF8566;
   --orso-fill:#35E08D;--orso-ink:#35E08D;
-  --badge-fill:#C41E12;--badge-ink:#E6ECF5;
+  --badge-fill:#961208;--badge-ink:#E6ECF5;
   --f:'Space Grotesk',system-ui,-apple-system,'Segoe UI',sans-serif;
   --r:14px;--wrap:1180px;--gut:34px;
 }
@@ -39,7 +39,7 @@ h3{font-size:18px;font-weight:600;letter-spacing:-.015em;line-height:1.25}
 .btn-yt:hover{background:#fff;transform:translateY(-1px)}
 .btn-li{border-color:var(--ghiaccio);color:var(--ghiaccio)}
 .btn-li:hover{background:var(--ghiaccio);color:var(--notte);transform:translateY(-1px)}
-.btn-sec{border-color:var(--linea-2);color:var(--corpo);font-weight:500}
+.btn-sec{background:transparent;border-color:var(--linea-2);color:var(--corpo);font-weight:500}
 .btn-sec:hover{border-color:var(--gg);color:var(--gg)}
 .link{color:var(--gg);font-weight:500;border-bottom:1px solid rgba(255,225,77,.35)}
 .link:hover{color:#fff;border-bottom-color:#fff}
@@ -120,8 +120,8 @@ h3{font-size:18px;font-weight:600;letter-spacing:-.015em;line-height:1.25}
 
 /* rubriche: accento solo come chip/barra */
 .rub{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--notte);background:var(--gg);padding:4px 8px;border-radius:6px;line-height:1}
-.rub-gufo-reale{background:var(--gufo-fill);color:#fff}
-.rub-controcorrente{background:var(--cc-fill);color:var(--notte)}
+.rub-gufo-reale{background:var(--gufo-ink);color:var(--notte)}
+.rub-controcorrente{background:var(--cc-ink);color:var(--notte)}
 .rub-orso{background:var(--orso-fill);color:var(--notte)}
 .card .img .rub{position:absolute;left:10px;top:10px;z-index:1}
 
@@ -194,6 +194,7 @@ h3{font-size:18px;font-weight:600;letter-spacing:-.015em;line-height:1.25}
 .fonti{display:flex;flex-wrap:wrap;gap:8px;margin:-14px 0 28px}
 #esplora .griglia>[hidden]{display:none}
 .altri{display:flex;justify-content:center;margin-top:34px}
+.altri .btn{gap:0}
 .vuoto{color:var(--muto);padding:30px 0}
 
 /* ---------- chi sono + footer ---------- */
